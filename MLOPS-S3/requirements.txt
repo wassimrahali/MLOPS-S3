@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+joblib
+numpy
+pytest
+prefect
+black
+flake8
+bandit
+mlflow
+mlflow
